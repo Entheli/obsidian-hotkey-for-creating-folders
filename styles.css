@@ -1,0 +1,6 @@
+.folder-create-modal .modal-content { padding-bottom: 14px; }
+.folder-create-description, .folder-create-status { color: var(--text-muted); font-size: var(--font-ui-small); margin: 6px 0; }
+.folder-create-input { width: 100%; box-sizing: border-box; font-size: var(--font-ui-large); padding: 8px 10px; }
+.folder-create-suggestions { margin-top: 8px; max-height: 220px; overflow-y: auto; }
+.folder-create-suggestion { display: flex; gap: 8px; align-items: center; padding: 6px 8px; border-radius: 4px; color: var(--text-muted); }
+.folder-create-suggestion.is-selected { background: var(--background-modifier-hover); color: var(--text-normal); }

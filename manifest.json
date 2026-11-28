@@ -1,0 +1,9 @@
+{
+  "id": "hotkey-create-folders",
+  "name": "Hotkey Create Folders",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Create nested folders using a keyboard-friendly path prompt.",
+  "author": "",
+  "isDesktopOnly": false
+}

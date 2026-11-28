@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": { "obsidian": ["node_modules/obsidian"] },
+    "strict": true,
+    "target": "es2018",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["dom", "es2021"],
+    "allowJs": false,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "importsNotUsedAsValues": "remove",
+    "useDefineForClassFields": true
+  },
+  "include": ["main.ts"]
+}
